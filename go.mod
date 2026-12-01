@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
-	github.com/fairwindsops/controller-utils v0.3.4
+	github.com/fairwindsops/controller-utils v0.4.1
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/mux v1.8.1
 	github.com/prometheus/client_golang v1.25.0
