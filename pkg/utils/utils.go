@@ -106,9 +106,9 @@ func FormatResourceList(rl v1.ResourceList) v1.ResourceList {
 
         // Force the internal string cache to be regenerated.
 		// When mem.Set() is called, the internal string representation (private field 's') is cleared.
-		// Calling .String() forces it to be recomputed and stored.
+		// Calling .CacheString() forces it to be recomputed and stored (.String() no longer stores it).
 		// This is required for DeepEqual comparisons in unit tests to pass, as they compare private fields.
-        _ = mem.String()
+		mem.CacheString()
 
 		rl[v1.ResourceMemory] = mem
 	}
